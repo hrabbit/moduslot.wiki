@@ -12,13 +12,13 @@ Welcome to the **ModuSlot** documentation Wiki. Pages in this Wiki are automatic
 
 ## Developer & SDK Guides
 
-- [ModuSlot Carrera Digital Module Manual & Integration Reference (v1.0.0)](Carrera-Digital-Manual)
 - [ModuSlot I/O Discovery & Message Bus Contract (v1.0.0)](IO-Discovery-Contract)
 - [ModuSlot Module Developer Handbook & API Reference (v1.0.10)](Module-Developer-Handbook)
 - [ModuSlot Third-Party Module SDK & Scaffold Guide (v1.0.5)](Third-Party-Module-SDK-Scaffold-Guide)
 
 ## Module Manuals & Help
 
+- [ModuSlot Carrera Digital Module Manual & Integration Reference (v1.0.0)](Carrera-Digital-Manual)
 - [ModuSlot Parts Manager Catalog Manual (v1.0.0)](Parts-Manager-Catalog-Manual)
 - [ModuSlot Scalextric ARC PRO Module Manual & Integration Reference (v1.0.0)](Scalextric-ARC-PRO-Manual)
 - [ModuSlot Spaces Document Specification (v1.0.0)](Spaces-Document-Specification)

@@ -10,7 +10,6 @@
 
 ### Developer & SDK Guides
 
-- [ModuSlot Carrera Digital Module Manual & Integration Reference (v1.0.0)](Carrera-Digital-Manual)
 - [ModuSlot I/O Discovery & Message Bus Contract (v1.0.0)](IO-Discovery-Contract)
 - [ModuSlot Module Developer Handbook & API Reference (v1.0.10)](Module-Developer-Handbook)
 - [ModuSlot Third-Party Module SDK & Scaffold Guide (v1.0.5)](Third-Party-Module-SDK-Scaffold-Guide)
@@ -18,6 +17,7 @@
 ### Module Manuals & Specifications
 
 - **Carrera Digital**
+  - [ModuSlot Carrera Digital Module Manual & Integration Reference (v1.0.0)](Carrera-Digital-Manual)
   - [Carrera Digital Hardware Bridge](Carrera-Digital-Overview)
 - **Dashboard**
   - [Home Dashboard Overview](Dashboard-Overview)
