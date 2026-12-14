@@ -12,9 +12,13 @@ Open the floating modeless **IO Simulator** window side-by-side with Track Desig
 
 ## Tabbed Per-Device Interface
 
+![IO Simulator window showing live device input triggers, output indicators, and MQTT traffic log](assets/iosimulator/io-simulator.png)
+
+*Figure 1: The floating IO Simulator window displaying per-device tabs, styled input triggers (including Marshal Pause / Resume), live output indicators, and the Message service (MQTT) traffic log.*
+
 - **One Tab Per Online Device**: Each online `IoDeviceManifest` gets its own tab labeled **`[{type}] {device_name}`** (for example, `[ESP32] Virtual ESP32 1` or `[ARC PRO] Virtual ARC PRO 1`). The active tab is preserved across refreshes.
 - **Sensor & Output Style Badges**:
-  - **Inputs**: Styled by sensor type (`⚡ Optical`, `📡 Gate Trigger`, `🔘 Trigger`). Clicking any button publishes a non-retained event to `moduslot/io/event/<module_id>/<device_id>/<endpoint_id>`.
+  - **Inputs**: Styled by sensor type (`⚡ Optical`, `📡 Gate Trigger`, `🔘 Trigger`), including both lane/sector sensors and global track input triggers such as **Marshal Pause / Resume** (`marshal_pause`). Clicking any button publishes a non-retained event to `moduslot/io/event/<module_id>/<device_id>/<endpoint_id>`.
   - **Outputs**: Live visual indicators (`🚦 Start Gantry` 5-LED strip, `🚩 Sector Flag` color pill, `🔌 Power Relay` `ON`/`OFF` badge) update in real time when `moduslot/io/command/<module_id>/<device_id>/<endpoint_id>` arrives.
 - **Active Track Part Mapping**:
   - Whenever an endpoint is bound to a marker on the currently active track in **Track Designer**, **IO Simulator** displays the exact mapping (`📍 Track: "<label>" • <part_number> (<instance_id>) • <slot> @ <offset> mm`) directly beneath that endpoint's control.
